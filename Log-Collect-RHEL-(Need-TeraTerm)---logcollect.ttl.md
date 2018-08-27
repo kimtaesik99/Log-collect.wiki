@@ -1,5 +1,5 @@
 username = 'root'
-hostip = 'xxx.xxx.xxx.xxx' <-- collect server`s IP 
+hostip = 'xxx.xxx.xxx.xxx' <!-- collect server`s IP -->
 userpasswd = 'Passw0rd'
 portnum = '22'
 
@@ -15,7 +15,7 @@ wait "]#";
 
 sendln "tar cvf /tmp/`hostname`_`date +%Y%m%d`_log.tar -C /var/log/ audit/audit.log secure messages" ;
 
-sendln "scp /tmp/`hostname`_`date +%Y%m%d`_log.tar administrator@xxx.xxx.xxx.xxx:/LOG/" ; <--Windows Server`s IP(need OpenSSH-Win64/32 Tool)
+sendln "scp /tmp/`hostname`_`date +%Y%m%d`_log.tar administrator@xxx.xxx.xxx.xxx:/LOG/" ; <!--Windows Server`s IP(need OpenSSH-Win64/32 Tool) -->
 
 wait "password:" ;
 
